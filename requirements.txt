@@ -1,0 +1,9 @@
+lifelines==0.30.0
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+openpyxl
+rpy2
